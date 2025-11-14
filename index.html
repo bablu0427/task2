@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple To‑Do List</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <h1 class="title">To‑Do List</h1>
+
+    <form id="task-form" class="task-form" aria-label="Add a new task">
+      <label for="task-input" class="visually-hidden">Task</label>
+      <input
+        id="task-input"
+        class="task-input"
+        type="text"
+        placeholder="Type a new task and press Add or Enter"
+        autocomplete="off"
+        required
+      />
+      <button id="add-task-btn" class="btn add-btn" type="submit">Add Task</button>
+    </form>
+
+    <section class="list-section" aria-live="polite">
+      <ul id="task-list" class="task-list" role="list"></ul>
+    </section>
+
+    <p class="hint">Click a task text or its checkbox to mark complete. Use the ✕ button to delete.</p>
+  </main>
+</body>
+</html>
